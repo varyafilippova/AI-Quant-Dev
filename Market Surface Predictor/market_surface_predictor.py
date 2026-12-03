@@ -43,10 +43,10 @@ surf = ax.plot_surface(Tg, Vg, Pg, cmap=cm.coolwarm, alpha=0.9, edgecolor='none'
 contour = ax.contourf(Tg, Vg, Pg, zdir='z', offset=Pg.min()-10, cmap=cm.coolwarm, alpha=0.7)
 
 # Labels
-ax.set_xlabel('Time', fontsize=12)
-ax.set_ylabel('Volatility', fontsize=12)
-ax.set_zlabel('Price', fontsize=12)
-ax.set_title('Market Surface Predictor: Price vs Time vs Volatility', fontsize=14)
+ax.set_xlabel('Время', fontsize=12)
+ax.set_ylabel('Изменчивость', fontsize=12)
+ax.set_zlabel('Цена', fontsize=12)
+ax.set_title('Предсказатель рыночной тенденции: Цена vs Время vs Изменчивость', fontsize=14)
 
 fig.colorbar(surf, shrink=0.5, aspect=10, label='Price')
 
